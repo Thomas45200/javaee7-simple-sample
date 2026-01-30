@@ -1,0 +1,8 @@
+echo "commit 1 sur develop" >> develop.txt
+git add develop.txt
+git commit -m "develop: commit 1"
+
+echo "commit 2 sur develop" >> develop.txt
+git add develop.txt
+git commit -m "develop: commit 2"
+commit 1 sur develop
